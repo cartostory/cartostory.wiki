@@ -10,4 +10,4 @@ We want to have an interface to read about a journey and see the places mentione
 # What needs to be done to get us started
 * Dummy story has to be written (Lorem ipsum will do).
 * Dummy route has to be made.
-* Decision has to be made about how to represent the anchors both in the text and the map.
+* Decision has to be made about [how to represent the bindings between the map and the text](https://github.com/cartostory/cartostory/wiki/Map-x-Story-bindings).
