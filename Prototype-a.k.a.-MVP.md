@@ -3,7 +3,7 @@ We want to have an interface to read about a journey and see the places mentione
 
 # Functionalities
 * A completely static page based on data from apiary or github itself.
-* Vertically divided page with the map on the left side and the story on the right.
+* Horizontally divided page with the map on the left side and the story on the right.
 * When the text is scrolled, the map moves accordingly as we hit new *keywords* while scrolling.
 * Map expects the data to come as GeoJSON.
 
