@@ -1,1 +1,1 @@
-Welcome to the cartostory wiki!
+Cartostory helps you track your rides, runs, hikes or memories. Put them on a map, write a story and bind the both parts together.
